@@ -1,11 +1,6 @@
 # Efficient Attention Mechanisms in GPT-2
 ## Sliding Window Attention & Sparse Attention
 
-## Team Members
-- Your Name
-- Team Member 2
-- Team Member 3 (if any)
-
 ---
 
 ## Project Description
